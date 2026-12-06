@@ -1,5 +1,5 @@
 // Remember the Good Old Days of GameMaker 8.1 and before?
-// Remember the super customizable Mark Overmars Pop Ups?
+// Remember the super customizable Mark Overmars Pop-Ups?
 // Well, they're back, and potentially better than ever...
 
 // Ubuntu requires GTK+3 and related packages to be installed:
