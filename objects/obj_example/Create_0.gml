@@ -17,11 +17,18 @@ DialogSetLocaleToAmericanEnglish();
 // Set Window Size for Dialogs:
 DialogSetWindowSize(720, 394);
 
+if (os_type == os_windows) {
+  // Embed All Dialogs in Main Game Window (Windows-Only):
+  environment_set_variable("IMGUI_DIALOG_EMBEDDED", string(true));
+} else if (os_type == os_linux) {
+  // Force Linux Adwaita Theme Blue Accent Color:
+  environment_unset_variable("XDG_CURRENT_DESKTOP");
+  // Uncomment the line below for Ubuntu Orange Core Accent Color:
+  // environment_set_variable("XDG_CURRENT_DESKTOP", "ubuntu:GNOME");
+}
+
 // Set Title Bar Caption of Non-File-or-Directory-Selection Dialogs:
 environment_set_variable("IMGUI_DIALOG_CAPTION", window_get_caption());
-
-// Embed All Dialogs in Main Game Window (Windows-Only):
-environment_set_variable("IMGUI_DIALOG_EMBEDDED", string(true));
 
 // Do Not Display Any Dialogs in Borderless Mode (Default Behavior):
 environment_set_variable("IMGUI_DIALOG_NOBORDER", string(false));
