@@ -15,6 +15,5 @@
   ],
   "ResourceOrderSettings": [
     {"name":"libfiledialogs","order":1,"path":"extensions/libfiledialogs/libfiledialogs.yy",},
-    {"name":"compatibility_report_061226_202108218","order":1,"path":"notes/compatibility_report_061226_202108218/compatibility_report_061226_202108218.yy",},
   ],
 }

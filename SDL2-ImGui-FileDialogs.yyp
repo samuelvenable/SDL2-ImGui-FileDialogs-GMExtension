@@ -38,8 +38,6 @@
     {"id":{"name":"libfiledialogs","path":"extensions/libfiledialogs/libfiledialogs.yy",},},
     {"id":{"name":"libfilesystem","path":"extensions/libfilesystem/libfilesystem.yy",},},
     {"id":{"name":"rm_example","path":"rooms/rm_example/rm_example.yy",},},
-    {"id":{"name":"notes","path":"notes/notes/notes.yy",},},
-    {"id":{"name":"compatibility_report_061226_202108218","path":"notes/compatibility_report_061226_202108218/compatibility_report_061226_202108218.yy",},},
   ],
   "RoomOrderNodes": [
     {"roomId":{"name":"rm_example","path":"rooms/rm_example/rm_example.yy",},},
