@@ -1,6 +1,12 @@
-application_surface_enable(false);
 display_set_gui_size(window_get_width(), window_get_height());
+draw_set_color(dwSystemBackgroundColor);
+draw_rectangle(-32, -32, window_get_width() + 32, window_get_height() + 32, false);
+draw_set_color(dwSystemAccentColor);
+draw_rectangle(32, 32, window_get_width() - 32, window_get_height() - 32, false);
+draw_set_color(dwSystemBackgroundColor);
+draw_rectangle(64, 64, window_get_width() - 64, window_get_height() - 64, false);
+draw_set_color(dwSystemForegroundColor);
 draw_set_halign(fa_center);
 draw_set_valign(fa_middle);
 draw_set_font(fnt_example);
-draw_text(window_get_width() / 2, window_get_height() / 2, "Left-Click to Open a Dialog Box!")
+draw_text(window_get_width() / 2, window_get_height() / 2, "Left-Click to Open a Dialog Box!");

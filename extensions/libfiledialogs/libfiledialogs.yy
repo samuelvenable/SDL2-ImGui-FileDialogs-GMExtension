@@ -58,6 +58,10 @@
             1,
             2,
           ],"documentation":"","externalName":"get_number","help":"_GetNumber(lpMsgStr,nDefNum)","hidden":true,"kind":1,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemGetBackgroundColor","argCount":0,"args":[],"documentation":"","externalName":"system_get_background_color","help":"SystemGetBackgroundColor()","hidden":false,"kind":1,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemGetForegroundColor","argCount":0,"args":[],"documentation":"","externalName":"system_get_foreground_color","help":"SystemGetForegroundColor()","hidden":false,"kind":1,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemGetAccentColor","argCount":0,"args":[],"documentation":"","externalName":"system_get_accent_color","help":"SystemGetAccentColor()","hidden":false,"kind":1,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemSetupBorderColor","argCount":0,"args":[],"documentation":"","externalName":"system_setup_border_color","help":"SystemSetupBorderColor()","hidden":false,"kind":1,"returnType":2,},
       ],"init":"","kind":1,"order":[
         {"name":"_GetOpenFileName","path":"extensions/libfiledialogs/libfiledialogs.yy",},
         {"name":"_GetOpenFileNames","path":"extensions/libfiledialogs/libfiledialogs.yy",},

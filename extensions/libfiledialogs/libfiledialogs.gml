@@ -1,5 +1,6 @@
 #define _DialogInitialize
 	environment_set_variable("IMGUI_DIALOG_PARENT", string(int64(window_handle())));
+	SystemSetupBorderColor();
 
 #define ShowMessage
 	_ShowMessage(string(argument0));

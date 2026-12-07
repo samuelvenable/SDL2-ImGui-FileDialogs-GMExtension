@@ -1,0 +1,3 @@
+Font has no texture in GameMaker Studio 1 project, forced to regenerate
+Font texture has been regenerated - inconsistencies may occur
+Game speed set to 30
