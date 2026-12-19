@@ -1,6 +1,6 @@
 window_set_caption("Dear ImGui File Dialogs");
-window_set_min_width(800);
-window_set_min_height(600);
+window_set_min_width(640);
+window_set_min_height(480);
 
 dwSystemBackgroundColor = SystemGetBackgroundColor();
 dwSystemForegroundColor = SystemGetForegroundColor();

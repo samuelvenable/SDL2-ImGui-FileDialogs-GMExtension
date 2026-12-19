@@ -9,4 +9,4 @@ draw_set_color(dwSystemForegroundColor);
 draw_set_halign(fa_center);
 draw_set_valign(fa_middle);
 draw_set_font(fnt_example);
-draw_text(window_get_width() / 2, window_get_height() / 2, "Left-Click to Open a Dialog Box!");
+draw_text(window_get_width() / 2, window_get_height() / 2, "Left-Click to\nOpen a Dialog Box!");
