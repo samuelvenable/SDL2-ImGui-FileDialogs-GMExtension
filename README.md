@@ -1,4 +1,8 @@
 # SDL2 ImGui File Dialogs GameMaker Extension
 Create Dear ImGui Dialog Boxes, (Both File Selection and Beyond), in GameMaker
 
-![Slideshow](slideshow.gif)
+![Windows](win32.gif)
+
+![macOS](macos.gif)
+
+![Linux](linux.gif)
