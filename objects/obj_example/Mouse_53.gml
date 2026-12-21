@@ -44,3 +44,6 @@ if (nDialogId == 9) { lpDialogResult = GetString("Enter a string in the password
 
 // Enter a Number in the TextBox and Echo the Result
 if (nDialogId == 10) { nDialogResult = GetNumber("Enter a number in the password box below:", 404); alarm[0] = 10; }
+
+// Choose a Color from the Color Picker and Echo the Result
+if (nDialogId == 11) { nDialogResult = GetColor(255, "Color Picker"); alarm[0] = 10; }

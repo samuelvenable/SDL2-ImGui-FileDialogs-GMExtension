@@ -62,6 +62,10 @@
         {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemGetForegroundColor","argCount":0,"args":[],"documentation":"","externalName":"system_get_foreground_color","help":"SystemGetForegroundColor()","hidden":false,"kind":1,"returnType":2,},
         {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemGetAccentColor","argCount":0,"args":[],"documentation":"","externalName":"system_get_accent_color","help":"SystemGetAccentColor()","hidden":false,"kind":1,"returnType":2,},
         {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"SystemSetupBorderColor","argCount":0,"args":[],"documentation":"","externalName":"system_setup_border_color","help":"SystemSetupBorderColor()","hidden":false,"kind":1,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"_GetColor","argCount":0,"args":[
+            2,
+            1,
+          ],"documentation":"","externalName":"get_color_ext","help":"_GetColor(nDefCol,lpTitle)","hidden":true,"kind":1,"returnType":2,},
       ],"init":"","kind":1,"order":[
         {"name":"_GetOpenFileName","path":"extensions/libfiledialogs/libfiledialogs.yy",},
         {"name":"_GetOpenFileNames","path":"extensions/libfiledialogs/libfiledialogs.yy",},
@@ -78,7 +82,7 @@
         {"resourceType":"GMProxyFile","resourceVersion":"1.0","name":"libfiledialogs_arm64.so","TargetMask":7,},
       ],"uncompress":false,"usesRunnerInterface":false,},
     {"resourceType":"GMExtensionFile","resourceVersion":"1.0","name":"libfiledialogs.zip","constants":[],"copyToTargets":0,"filename":"libfiledialogs.zip","final":"","functions":[],"init":"","kind":4,"order":[],"origname":"","ProxyFiles":[],"uncompress":false,"usesRunnerInterface":false,},
-    {"resourceType":"GMExtensionFile","resourceVersion":"1.0","name":"libfiledialogs.gml","constants":[],"copyToTargets":-1,"filename":"libfiledialogs.gml","final":"","functions":[
+    {"resourceType":"GMExtensionFile","resourceVersion":"1.0","name":"libfiledialogs.gml","constants":[],"copyToTargets":194,"filename":"libfiledialogs.gml","final":"","functions":[
         {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"GetOpenFileName","argCount":0,"args":[
             1,
             1,
@@ -119,6 +123,10 @@
             1,
             2,
           ],"documentation":"","externalName":"GetNumber","help":"GetNumber(lpMsgStr,nDefNum)","hidden":false,"kind":2,"returnType":2,},
+        {"resourceType":"GMExtensionFunction","resourceVersion":"1.0","name":"GetColor","argCount":0,"args":[
+            2,
+            1,
+          ],"documentation":"","externalName":"GetColor","help":"GetColor(nDefCol,lpTitle)","hidden":false,"kind":2,"returnType":2,},
       ],"init":"_DialogInitialize","kind":2,"order":[
         {"name":"GetOpenFileName","path":"extensions/libfiledialogs/libfiledialogs.yy",},
         {"name":"GetOpenFileNames","path":"extensions/libfiledialogs/libfiledialogs.yy",},

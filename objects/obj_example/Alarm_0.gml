@@ -15,9 +15,10 @@ if (nDialogId == 7) { ShowMessage(lpDialogResult); }
 if (nDialogId == 8) { ShowMessage(nDialogResult); }
 if (nDialogId == 9) { ShowMessage(lpDialogResult); }
 if (nDialogId == 10) { ShowMessage(nDialogResult); }
+if (nDialogId == 11) { ShowMessage(nDialogResult); }
 
 // Next Dialog
 nDialogId += 1;
 
 // End of Demo
-if (nDialogId == 11) { nDialogId = 0; }
+if (nDialogId == 12) { nDialogId = 0; }

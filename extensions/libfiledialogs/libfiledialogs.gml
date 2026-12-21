@@ -46,3 +46,7 @@
 	res = _GetDirectory(string(argument0), string(argument1));
 	if (res == "(null)") res = "";
 	return res;
+
+#define GetColor
+	res = _GetColor(real(argument0), string(argument1));
+	return res;
